@@ -1,3 +1,4 @@
+# © 2026 Mohamed Hisham · SPDX-License-Identifier: MIT
 """SQLite-backed scan, runtime, repair, and test history with private permissions."""
 from __future__ import annotations
 

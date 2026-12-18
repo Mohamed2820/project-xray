@@ -1,3 +1,4 @@
+# © 2026 Mohamed Hisham · SPDX-License-Identifier: MIT
 """Bounded Python runtime event collection without argument or local-value capture."""
 from __future__ import annotations
 

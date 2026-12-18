@@ -1,3 +1,4 @@
+# © 2026 Mohamed Hisham · SPDX-License-Identifier: MIT
 """Runtime adapter contract for pluggable language-specific observers."""
 from __future__ import annotations
 

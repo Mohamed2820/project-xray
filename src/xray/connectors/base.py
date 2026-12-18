@@ -1,3 +1,4 @@
+# © 2026 Mohamed Hisham · SPDX-License-Identifier: MIT
 """Connector contracts shared by local and future remote project sources."""
 from __future__ import annotations
 

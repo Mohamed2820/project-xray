@@ -1,3 +1,4 @@
+# © 2026 Mohamed Hisham · SPDX-License-Identifier: MIT
 """Conservative Python taint tracing with bounded local interprocedural resolution."""
 from __future__ import annotations
 

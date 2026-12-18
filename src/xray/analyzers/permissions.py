@@ -1,3 +1,4 @@
+# © 2026 Mohamed Hisham · SPDX-License-Identifier: MIT
 """Static inspection of declared Android, CI, and container privileges."""
 from __future__ import annotations
 

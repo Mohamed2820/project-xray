@@ -1,3 +1,4 @@
+# © 2026 Mohamed Hisham · SPDX-License-Identifier: MIT
 """Explicit, opt-in Python runtime execution adapter."""
 from __future__ import annotations
 

@@ -1,3 +1,4 @@
+# © 2026 Mohamed Hisham · SPDX-License-Identifier: MIT
 """Typed, serializable data models shared by the X-Ray engine."""
 from __future__ import annotations
 

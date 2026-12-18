@@ -1,3 +1,4 @@
+# © 2026 Mohamed Hisham · SPDX-License-Identifier: MIT
 """Plugin-driven static analysis with bounded reads and evidence-backed reports."""
 from __future__ import annotations
 

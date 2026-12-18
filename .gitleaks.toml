@@ -1,0 +1,18 @@
+# Gitleaks configuration for project-xray.
+# The default rule set is used unchanged. The only exemptions are the committed
+# canary decoy files and the fake keys that unit tests feed to parsers.
+
+title = "gitleaks config"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Canary decoys and fake keys used by tests"
+paths = [
+  '''(^|/)\.env\.decoy$''',
+  '''(^|/)config/backup/[^/]*\.decoy$''',
+]
+regexes = [
+
+]

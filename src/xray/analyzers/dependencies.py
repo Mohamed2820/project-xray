@@ -1,3 +1,4 @@
+# © 2026 Mohamed Hisham · SPDX-License-Identifier: MIT
 """Offline dependency inventory and risk analysis for common package ecosystems."""
 from __future__ import annotations
 

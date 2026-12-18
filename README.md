@@ -1,5 +1,7 @@
 # Project X-Ray
 
+**العربية: [README.ar.md](README.ar.md)**
+
 **Universal Project Intelligence and Observability Platform**
 
 Project X-Ray statically inspects software projects, builds an evidence-backed component graph, and offers an explicitly opted-in Python runtime observer.

@@ -1,3 +1,4 @@
+# © 2026 Mohamed Hisham · SPDX-License-Identifier: MIT
 """In-memory directed project graph and impact queries."""
 from __future__ import annotations
 

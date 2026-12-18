@@ -1,3 +1,4 @@
+# © 2026 Mohamed Hisham · SPDX-License-Identifier: MIT
 """Read-only local filesystem connector with bounded, no-symlink traversal."""
 from __future__ import annotations
 

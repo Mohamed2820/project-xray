@@ -1,3 +1,4 @@
+# © 2026 Mohamed Hisham · SPDX-License-Identifier: MIT
 """Non-executing Python structure extraction using the standard-library AST."""
 from __future__ import annotations
 

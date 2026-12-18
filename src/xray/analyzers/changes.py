@@ -1,3 +1,4 @@
+# © 2026 Mohamed Hisham · SPDX-License-Identifier: MIT
 """Snapshot-based change intelligence; no Git subprocess or source execution."""
 from __future__ import annotations
 

@@ -1,3 +1,4 @@
+# © 2026 Mohamed Hisham · SPDX-License-Identifier: MIT
 """Evidence-backed root-cause and affected-component correlation."""
 from __future__ import annotations
 

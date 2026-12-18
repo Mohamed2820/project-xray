@@ -1,3 +1,4 @@
+# © 2026 Mohamed Hisham · SPDX-License-Identifier: MIT
 """Explicit plugin registry; third-party plugins are trusted in-process code."""
 from __future__ import annotations
 

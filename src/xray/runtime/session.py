@@ -1,3 +1,4 @@
+# © 2026 Mohamed Hisham · SPDX-License-Identifier: MIT
 """Parent-process runtime orchestration and static/runtime graph correlation."""
 from __future__ import annotations
 

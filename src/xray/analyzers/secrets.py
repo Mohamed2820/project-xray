@@ -1,3 +1,4 @@
+# © 2026 Mohamed Hisham · SPDX-License-Identifier: MIT
 """Bounded secret-pattern scanning. Matched values are never returned."""
 from __future__ import annotations
 

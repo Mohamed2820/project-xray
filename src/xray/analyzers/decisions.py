@@ -1,3 +1,4 @@
+# © 2026 Mohamed Hisham · SPDX-License-Identifier: MIT
 """Explicit Architecture Decision Record (ADR) inventory with credential redaction."""
 from __future__ import annotations
 

@@ -1,3 +1,4 @@
+# © 2026 Mohamed Hisham · SPDX-License-Identifier: MIT
 """Loopback-only, read-only HTTP dashboard for Project X-Ray."""
 from __future__ import annotations
 

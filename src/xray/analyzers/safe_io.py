@@ -1,3 +1,4 @@
+# © 2026 Mohamed Hisham · SPDX-License-Identifier: MIT
 """Safe, bounded file access for paths inside a scanned project."""
 from __future__ import annotations
 

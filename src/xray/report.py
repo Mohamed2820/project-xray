@@ -1,3 +1,4 @@
+# © 2026 Mohamed Hisham · SPDX-License-Identifier: MIT
 """Stable JSON report serialization with atomic, private output writes."""
 from __future__ import annotations
 
